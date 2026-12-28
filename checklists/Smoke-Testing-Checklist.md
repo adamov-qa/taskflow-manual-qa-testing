@@ -13,7 +13,7 @@ before proceeding with detailed functional testing.
 - Testing Type: Manual Smoke Testing
 - Browser: Google Chrome
 - Environment: Web
-- Test Execution Date: Pending
+- Test Execution Date: 2026-12-28
 - Tester: Aleks Adamov
 
 ## 3. Preconditions
@@ -26,13 +26,13 @@ before proceeding with detailed functional testing.
 
 ## 4. Application Availability
 
-- [ ] SMOKE-001: Verify that the application loads successfully.
-- [ ] SMOKE-002: Verify that the Home page is displayed.
-- [ ] SMOKE-003: Verify that the navigation menu is functional.
+- [x] SMOKE-001: Verify that the application loads successfully.
+- [x] SMOKE-002: Verify that the Home page is displayed.
+- [x] SMOKE-003: Verify that the navigation menu is functional.
 
 ## 5. Authentication
 
-- [ ] SMOKE-004: Verify that the Registration page loads.
+- [x] SMOKE-004: Verify that the Registration page loads.
 - [ ] SMOKE-005: Verify successful user registration.
 - [ ] SMOKE-006: Verify successful login with valid credentials.
 - [ ] SMOKE-007: Verify that invalid credentials are rejected.
